@@ -1,5 +1,4 @@
-# Reviewer Assessment (Ecommerce, Medium)
-
+# Reviewer Assessment
 You are the reviewer. Read everything below and respond to the questions at the end. Your role is to evaluate the task, the model response, and the comment written by a trainer who ran the task using an agentic server.
 
 ---
